@@ -3,6 +3,7 @@ In this post, I will attempt to document my understanding of how to do Dependenc
 
 Dependency Injection is a technique used to provide a set of dependencies that a system requires at runtime. This technique is especially advantageous when testing that the system complies with business rules without having to provide all of the dependencies that a production environment may require.
 
+Here's a [video in which I discuss the implementation details.](https://www.youtube.com/watch?v=i8oElxSDj0U&w=560&h=315)
 <h2>Function Interface</h2>
 To support Dependency Injection within a functional programming paradigm, we can create a type to represent the interface to a function. To accomplish this, we need to specify the signature of the arbitrary function.
 
