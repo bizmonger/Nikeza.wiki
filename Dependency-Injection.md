@@ -90,7 +90,7 @@ We can engineer our webpage to have the capability to run in either isolation or
 <br/>
 <strong>The client code was updated with the following call to the tryLogin function:</strong>
 <br/>
-
+<br/>
         OnLogin subMsg ->
             case subMsg of
                 Login.Attempt v ->
