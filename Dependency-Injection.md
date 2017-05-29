@@ -28,7 +28,6 @@ We can then use this type as an interface to a function. Hence, we can pass a fu
 
 <br/>
 <h2>Test API</h2>
-<br/>
 
 The TestAPI is a server library that is designed to support testing by executing client requests. These requests can be for serving up some arbitrary value to the client or by executing some arbitrary operation that adheres to an interface that the client is required to comply with.
 
@@ -53,7 +52,6 @@ The TestAPI is a server library that is designed to support testing by executing
 
 <br/>
 <h2>Registering Dependencies</h2>
-<br/>
 
 We can engineer our webpage to have the capability to run in either isolation or integration mode. Isolation mode means that our webpage will not rely on system integration (i.e. web server) to function. Hence, our webpage is its own self-contained system. Integration mode, on the other hand, means that our system does require external systems in order for the webpage to be functional.
 
