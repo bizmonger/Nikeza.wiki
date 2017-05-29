@@ -7,6 +7,8 @@ Dependency Injection is a technique used to provide a set of dependencies that a
 To support Dependency Injection within a functional programming paradigm, we can create a type to represent the interface to a function. To accomplish this, we need to specify the signature of the arbitrary function.
 
 <br/>
+<br/>
+
 <strong>
 Here's a type called <em>LoginFunction</em> within the <em>Domain.Core</em> module along with its signature:</strong>
 
