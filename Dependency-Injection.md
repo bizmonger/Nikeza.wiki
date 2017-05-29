@@ -33,7 +33,6 @@ The TestAPI is a server library that is designed to support testing by executing
 
 <strong>Here's the implementation of the <em>TestAPI's tryLogin</em> function:</strong>
 <br/>
-<br/>
 
     module Tests.TestAPI exposing (..)
     
