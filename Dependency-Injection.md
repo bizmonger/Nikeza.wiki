@@ -11,13 +11,16 @@ To support Dependency Injection within a functional programming paradigm, we can
 
 <strong>
 Here's a type called <em>LoginFunction</em> within the <em>Domain.Core</em> module along with its signature:</strong>
+<br/>
 
     type alias Loginfunction =
         Login.Model -> Login.Model
 
 We can then use this type as an interface to a function. Hence, we can pass a function as an argument to the <em>tryLogin</em> function as well as other parameters.
 
+<br/>
 <strong>Here's an example:</strong>
+<br/>
 
     tryLogin : Login.Loginfunction -> String -> String -> Login.Model
     tryLogin loginf username password =
@@ -26,7 +29,9 @@ We can then use this type as an interface to a function. Hence, we can pass a fu
 <h2>Test API</h2>
 The TestAPI is a server library that is designed to support testing by executing client requests. These requests can be for serving up some arbitrary value to the client or by executing some arbitrary operation that adheres to an interface that the client is required to comply with.
 
+<br/>
 <strong>Here's the implementation of the <em>TestAPI's tryLogin</em> function:</strong>
+<br/>
 
     module Tests.TestAPI exposing (..)
     
@@ -45,7 +50,9 @@ The TestAPI is a server library that is designed to support testing by executing
 <h2>Registering Dependencies</h2>
 We can engineer our webpage to have the capability to run in either isolation or integration mode. Isolation mode means that our webpage will not rely on system integration (i.e. web server) to function. Hence, our webpage is its own self-contained system. Integration mode, on the other hand, means that our system does require external systems in order for the webpage to be functional.
 
+<br/>
 <strong>Here's some of the code to do it:</strong>
+<br/>
 
     import Domain.Core exposing (..)
     import Controls.Login as Login exposing (..)
@@ -74,8 +81,9 @@ We can engineer our webpage to have the capability to run in either isolation or
             Isolation ->
                 Dependencies TestAPI.tryLogin
 
+<br/>
 <strong>The client code was updated with the following call to the tryLogin function:</strong>
-
+<br/>
 
         OnLogin subMsg ->
             case subMsg of
