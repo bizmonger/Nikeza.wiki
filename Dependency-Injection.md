@@ -30,7 +30,6 @@ We can then use this type as an interface to a function. Hence, we can pass a fu
 
 The TestAPI is a server library that is designed to support testing by executing client requests. These requests can be for serving up some arbitrary value to the client or by executing some arbitrary operation that adheres to an interface that the client is required to comply with.
 
-<br/>
 <strong>Here's the implementation of the <em>TestAPI's tryLogin</em> function:</strong>
 <br/>
 
