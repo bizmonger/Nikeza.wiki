@@ -2,9 +2,11 @@
 In this post, I will attempt to document my understanding of how to do Dependency Injection within Elm.
 
 Dependency Injection is a technique used to provide a set of dependencies that a system requires at runtime. This technique is especially advantageous when testing that the system complies with business rules without having to provide all of the dependencies that a production environment may require.
+
 <h2>Function Interface</h2>
 To support Dependency Injection within a functional programming paradigm, we can create a type to represent the interface to a function. To accomplish this, we need to specify the signature of the arbitrary function.
 
+<br/>
 <strong>
 Here's a type called <em>LoginFunction</em> within the <em>Domain.Core</em> module along with its signature:</strong>
 
