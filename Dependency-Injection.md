@@ -10,6 +10,7 @@ To support Dependency Injection within a functional programming paradigm, we can
 <br/>
 
 <strong>
+<br/>
 Here's a type called <em>LoginFunction</em> within the <em>Domain.Core</em> module along with its signature:</strong>
 <br/>
 
