@@ -91,14 +91,14 @@ We can engineer our webpage to have the capability to run in either isolation or
 <strong>The client code was updated with the following call to the tryLogin function:</strong>
 <br/>
 <br/>
-        OnLogin subMsg ->
-            case subMsg of
-                Login.Attempt v ->
-                    let
-                        latest =
-                            Login.update subMsg model.login
-                    in
-                        { model | login = runtime.tryLogin latest }
+    OnLogin subMsg ->
+        case subMsg of
+            Login.Attempt v ->
+                let
+                    latest =
+                        Login.update subMsg model.login
+                in
+                    { model | login = runtime.tryLogin latest }
 
 <h2>Conclusion</h2>
 In conclusion, I attempted to document my journey of learning Elm by exploring Dependency Injection.
