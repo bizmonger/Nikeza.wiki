@@ -26,7 +26,10 @@ We can then use this type as an interface to a function. Hence, we can pass a fu
     tryLogin loginf username password =
         loginf <| Login.Model username password False
 
+<br/>
 <h2>Test API</h2>
+<br/>
+
 The TestAPI is a server library that is designed to support testing by executing client requests. These requests can be for serving up some arbitrary value to the client or by executing some arbitrary operation that adheres to an interface that the client is required to comply with.
 
 <br/>
