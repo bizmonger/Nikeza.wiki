@@ -6,7 +6,7 @@ Currently and instance of Nikeza is hosted at https://lc-nikeza.now.sh
 npm install -g now
 ```
 
-## deploying a docker container
+## Deploying a Docker Container using now
 
 * Option 1. Build and deploy from a Dockerfile. (This doesn't work with multistage builds at the moment). 
   Navigate to the directory that has a Dockerfile and enter the command "now" 
