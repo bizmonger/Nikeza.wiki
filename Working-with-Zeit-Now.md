@@ -1,5 +1,5 @@
 
-Currently and instance of Nikeza is hosted at https://lc-nikeza.now.sh
+Currently an instance of Nikeza is hosted at https://lc-nikeza.now.sh
 
 ## Install Zeit now
 ```
